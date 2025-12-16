@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebsiteKU - Kontak</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    *{ box-sizing: border-box; }
+
+    body{
+        font-family: 'Poppins', sans-serif;
+        margin: 0; padding: 0;
+        background: linear-gradient(135deg, #00C9FF, #0054FF);
+        color: #fff;
+    }
+
+    .container{
+        width: 85%; margin: 30px auto;
+        padding: 25px;
+        background: rgba(255,255,255,0.18);
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    /* Header */
+    header h1{
+        font-size: 2.3em;
+        color: #fff;
+        margin-bottom: 5px;
+        text-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+    }
+
+    /* Navbar */
+    nav ul{
+        list-style: none;
+        padding: 0; margin: 15px 0;
+        display: flex;
+        gap: 20px;
+    }
+    nav ul li a{
+        text-decoration: none;
+        color: #fff;
+        padding: 8px 15px;
+        border-radius: 10px;
+        font-weight: 600;
+        transition: 0.3s ease;
+        background: rgba(255,255,255,0.15);
+    }
+    nav ul li a:hover{
+        background: rgba(255,255,255,0.35);
+        transform: scale(1.05);
+    }
+
+    /* Judul & paragraf */
+    .contact-section h2{
+        font-size: 1.7em;
+        margin-bottom: 8px;
+    }
+    .contact-section p{
+        line-height: 1.7;
+        font-weight: 300;
+        margin-bottom: 20px;
+        color: #e6e6e6;
+    }
+
+    /* Form */
+    form{
+        display: flex; flex-direction: column;
+        gap: 15px; max-width: 500px;
+        background: rgba(255,255,255,0.18);
+        padding: 20px;
+        border-radius: 12px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    label{
+        font-weight: 600;
+        color: #fff;
+    }
+    input, textarea{
+        width: 100%; padding: 12px;
+        border: none;
+        border-radius: 10px;
+        font-size: 15px;
+        background: rgba(255,255,255,0.85);
+        outline: none;
+        transition: 0.3s ease;
+    }
+    input:focus, textarea:focus{
+        border: 2px solid #0044ff;
+    }
+    textarea{
+        min-height: 120px; resize: vertical;
+    }
+
+    /* Tombol */
+    button{
+        padding: 10px 20px;
+        background-color: #0039FF;
+        border: none; border-radius: 10px;
+        font-size: 16px; font-weight: bold;
+        color: white; cursor: pointer;
+        transition: 0.3s ease;
+        width: fit-content;
+    }
+    button:hover{
+        background-color: #001FA3;
+        transform: scale(1.1);
+    }
+
+    /* Footer */
+    footer{
+        text-align: center;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 2px solid rgba(255,255,255,0.3);
+        color: #eee;
+        font-weight: 300;
+    }
+
+    /* Responsif */
+    @media(max-width: 768px){
+        .container{
+            width: 95%; padding: 20px;
+        }
+        form{ max-width: 100%; }
+    }
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kontak</h1>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                    <li><a href="kisah.html">kisah</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <div class="contact-section">
+                <h2>Hubungi Kami</h2>
+                <p>jika ingin menghubungi saya bisa langsung ke website zadiq.my.id </p>
+
+                <form id="contactForm">
+                    <div>
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Masukkan email" required>
+                    </div>
+                    <div>
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" placeholder="Tulis pesan anda..." required></textarea>
+                    </div>
+                    <button type="submit">Kirim</button>
+                </form>
+            </div>
+        </main>
+
+        <footer style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #777;">
+            &copy; 2025 WebsiteKU. All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Pesan Anda telah terkirim!\n(Terbuka di browser saja — untuk backend, butuh PHP/Node.js)');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

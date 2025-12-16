@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font-family: 'Poppins', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #59ff00, #59ff00);
+        color: #333;
+    }
+
+    .container {
+        width: 85%;
+        margin: 30px auto;
+        padding: 25px;
+        background: #ffffffee;
+        border-radius: 12px;
+        backdrop-filter: blur(5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Header */
+    header h1 {
+        margin: 0;
+        font-size: 2.2em;
+        font-weight: 700;
+        color: #59ff00;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    /* Navigasi */
+    nav ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 15px 0;
+        display: flex;
+        gap: 25px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #fff;
+        font-weight: bold;
+        background: #59ff00;
+        padding: 8px 15px;
+        border-radius: 8px;
+        transition: 0.3s ease;
+    }
+
+    nav ul li a:hover {
+        background: #59ff00;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Banner */
+    .banner {
+        width: 100%;
+        max-height: 320px;
+        object-fit: cover;
+        margin: 20px 0;
+        border-radius: 14px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    }
+
+    /* Description */
+    .description {
+        margin: 20px 0;
+        line-height: 1.7;
+        text-align: justify;
+        color: #444;
+    }
+
+    /* Overview Section */
+    .overview h2 {
+        margin-bottom: 20px;
+        font-size: 1.8em;
+        color: #59ff00;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #ffffffdd;
+        border-radius: 10px;
+        overflow: hidden;
+        border: 2px solid #59ff00;
+    }
+
+    th, td {
+        padding: 14px;
+        border: 1px solid #ddd;
+        text-align: left;
+    }
+
+    th {
+        background-color: #59ff00;
+        color: white;
+        font-weight: bold;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+</style>
+</html>
+<body>
+    <div class="container">
+        <header>
+            <h1>WebsiteKU</h1>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                    <li><a href="kisah.html">kisah</a></li>
+                    
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Banner Image -->
+            <img src="./diq.jpg" alt="Banner" class="banner">
+
+            <!-- Description -->
+            <div class="description">
+               Iqbal ikut pendakian sekolah di kawasan Merapi. Ia tidak mencari petualangan besar, hanya ingin memotret hutan yang kembali tumbuh setelah letusan dulu. Saat melewati jalur penuh batu lava, ia melihat tanaman kecil tumbuh di sela-selanya. Sederhana, tapi kuat.
+
+Pemandu menjelaskan bahwa alam bisa pulih sendiri selama tidak diganggu. Iqbal terdiam, lalu memotret lagi tanaman itu. Ia pulang tanpa cerita menegangkan, namun membawa pelajaran: petualangan tidak selalu soal puncak, kadang hanya tentang belajar menghargai yang tumbuh pelan-pelan.
+            </div>
+
+            <!-- Overview Section -->
+            <div class="overview">
+                <h2>Overview</h2>
+                <table>
+                    <tr>
+                        <th>Skill</th>
+                        <th>Pengalaman</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            <ul>
+                                <li>bahasa arab</li>
+                                <li>10 juz al-qur'an</li>
+                                <li>css</li>
+                                </ul>
+                        </td>
+                        <td>
+                            <ul>
+                                <li>saya mondok 6 tahun dari smp sampai ma</li>
+                                <li>smp & ma di ponpes jamaluddin bagek nyaka</li>
+                                <li>juara 1 tahfiz 5 juz</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
